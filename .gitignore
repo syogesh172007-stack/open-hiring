@@ -1,0 +1,64 @@
+# Virtual Environments
+venv/
+.venv/
+env/
+ENV/
+conda-env/
+.conda/
+*.egg-info/
+
+# Python Cache & Compiled Files
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter & Anaconda Internal Files
+.ipynb_checkpoints/
+anaconda_projects/
+*.db
+*.sqlite
+*.sqlite3
+
+# Secrets, Credentials & Environment Variables
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*secret*
+*password*
+credentials.json
+client_secret*.json
+service-account*.json
+*.token
+
+# Temporary & Log Files (project_log.txt is preserved)
+*.log
+*.tmp
+*.bak
+*.swp
+*.swo
+*~
+
+# OS & System Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# IDE / Editor Configuration
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
